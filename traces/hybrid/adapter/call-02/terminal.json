@@ -1,0 +1,13 @@
+{
+  "call": 2,
+  "httpStatus": 200,
+  "durationSeconds": 1.1750848269999778,
+  "originalRequestSha256": "909401075a4f7e2560c0db4796d986f26dd31ba2412ab143876ab21137c75b09",
+  "forwardedRequestSha256": "b550183e29d598c3eeed64d3c8aa89b15575b9b5d4dbd81ebb1aacaba636d9b5",
+  "responseSha256": "6796235b378352109577bc81dde15b6d1332480726e68addc58dab105d0c029a",
+  "thinkRequested": false,
+  "done": true,
+  "doneReason": "stop",
+  "promptTokens": 2424,
+  "completionTokens": 34
+}

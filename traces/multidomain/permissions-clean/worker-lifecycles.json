@@ -1,0 +1,221 @@
+{
+  "kind": "allowlisted projection of original Docker events",
+  "originalSha256": "4f41870cbb03c3e87f10ffc3982c2116ff7532b0c7da84c2550e56df1dcb708d",
+  "image": "sha256:5388a27f19ee16f4aa71b1d6b54f621d2f952e9f9b9f571e50482732046f65e7",
+  "workerCount": 8,
+  "workers": [
+    {
+      "id": "42663a1e0f76c8efa947e30316fe36dd82091593e1a906026b110a0b5a868292",
+      "events": [
+        {
+          "action": "create",
+          "timeNano": 1796056116901966681
+        },
+        {
+          "action": "attach",
+          "timeNano": 1796056116903080728
+        },
+        {
+          "action": "start",
+          "timeNano": 1796056117073267485
+        },
+        {
+          "action": "die",
+          "timeNano": 1796056117214107874,
+          "exitCode": "0"
+        },
+        {
+          "action": "destroy",
+          "timeNano": 1796056117221922623
+        }
+      ]
+    },
+    {
+      "id": "72a22be51c20491f6ec0025ae0871cfed07f7c424b55a848d79415c63cf82c22",
+      "events": [
+        {
+          "action": "create",
+          "timeNano": 1796056117338623692
+        },
+        {
+          "action": "attach",
+          "timeNano": 1796056117339819118
+        },
+        {
+          "action": "start",
+          "timeNano": 1796056117576882577
+        },
+        {
+          "action": "die",
+          "timeNano": 1796056117798687079,
+          "exitCode": "0"
+        },
+        {
+          "action": "destroy",
+          "timeNano": 1796056117816080085
+        }
+      ]
+    },
+    {
+      "id": "62edf49f944924dfa2326ed4f871e6a10d16fbd1d70ba3b8e8225a74cfbe3318",
+      "events": [
+        {
+          "action": "create",
+          "timeNano": 1796056117959715391
+        },
+        {
+          "action": "attach",
+          "timeNano": 1796056117961105767
+        },
+        {
+          "action": "start",
+          "timeNano": 1796056118191176402
+        },
+        {
+          "action": "die",
+          "timeNano": 1796056118506194537,
+          "exitCode": "0"
+        },
+        {
+          "action": "destroy",
+          "timeNano": 1796056118514604134
+        }
+      ]
+    },
+    {
+      "id": "092359406a2b5c8ea3437bac1f7eac9f6a6c3d4397a4737f4037e5844d7f11ab",
+      "events": [
+        {
+          "action": "create",
+          "timeNano": 1796056118607808217
+        },
+        {
+          "action": "attach",
+          "timeNano": 1796056118609037067
+        },
+        {
+          "action": "start",
+          "timeNano": 1796056118716429010
+        },
+        {
+          "action": "die",
+          "timeNano": 1796056118807571525,
+          "exitCode": "0"
+        },
+        {
+          "action": "destroy",
+          "timeNano": 1796056118815191366
+        }
+      ]
+    },
+    {
+      "id": "520ce6e251404c62a9b6cfeca4148ded26725acc0a60d2319d6725a79035fdba",
+      "events": [
+        {
+          "action": "create",
+          "timeNano": 1796056118951976981
+        },
+        {
+          "action": "attach",
+          "timeNano": 1796056118955732997
+        },
+        {
+          "action": "start",
+          "timeNano": 1796056119150538500
+        },
+        {
+          "action": "die",
+          "timeNano": 1796056119300136615,
+          "exitCode": "0"
+        },
+        {
+          "action": "destroy",
+          "timeNano": 1796056119306664357
+        }
+      ]
+    },
+    {
+      "id": "6b54b42ff6c62ea346f093bf0ef4f8e829140c8a7599c63379682beb0973c9ef",
+      "events": [
+        {
+          "action": "create",
+          "timeNano": 1796056119389610707
+        },
+        {
+          "action": "attach",
+          "timeNano": 1796056119390646399
+        },
+        {
+          "action": "start",
+          "timeNano": 1796056119507436440
+        },
+        {
+          "action": "die",
+          "timeNano": 1796056119736571766,
+          "exitCode": "0"
+        },
+        {
+          "action": "destroy",
+          "timeNano": 1796056119744266749
+        }
+      ]
+    },
+    {
+      "id": "a7b75f38a3a30ad3a83f6e42d8d9a0b9919faeffdece77cdfd150a117181243a",
+      "events": [
+        {
+          "action": "create",
+          "timeNano": 1796056119895626088
+        },
+        {
+          "action": "attach",
+          "timeNano": 1796056119897986759
+        },
+        {
+          "action": "start",
+          "timeNano": 1796056120209376705
+        },
+        {
+          "action": "kill",
+          "timeNano": 1796056120293059945
+        },
+        {
+          "action": "die",
+          "timeNano": 1796056120378597978,
+          "exitCode": "0"
+        },
+        {
+          "action": "destroy",
+          "timeNano": 1796056120385445268
+        }
+      ]
+    },
+    {
+      "id": "aac8cd8cd4dd060be95b2062c35bdf74df677020909eb7b142f8053e96ae62b4",
+      "events": [
+        {
+          "action": "create",
+          "timeNano": 1796056120473481141
+        },
+        {
+          "action": "attach",
+          "timeNano": 1796056120474612961
+        },
+        {
+          "action": "start",
+          "timeNano": 1796056120594192048
+        },
+        {
+          "action": "die",
+          "timeNano": 1796056120724349226,
+          "exitCode": "0"
+        },
+        {
+          "action": "destroy",
+          "timeNano": 1796056120730633465
+        }
+      ]
+    }
+  ],
+  "scope": "Owner-recorded physical events; unrelated containers and attributes excluded; not independent host authentication"
+}

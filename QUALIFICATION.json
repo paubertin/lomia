@@ -1,0 +1,68 @@
+{
+  "scope": "Local clean staging tree, preinstalled Node v22.16.0, Python 3.13.5. No runtime downloads, real inference, Docker, OS install or fresh-host setup measured. Original receipt replay only; controlled smoke tests use authored Node worker.",
+  "checks": [
+    {
+      "name": "6 offline smoke diagnostics",
+      "elapsedSeconds": 0.6946,
+      "result": "PASS"
+    },
+    {
+      "name": "traces/hybrid replay",
+      "elapsedSeconds": 0.108,
+      "result": "PASS",
+      "decision": "REJECTED"
+    },
+    {
+      "name": "traces/multidomain/transactions-clean replay",
+      "elapsedSeconds": 0.1024,
+      "result": "PASS",
+      "decision": "INCONCLUSIVE"
+    },
+    {
+      "name": "traces/multidomain/transactions-regression replay",
+      "elapsedSeconds": 0.1132,
+      "result": "PASS",
+      "decision": "REJECTED"
+    },
+    {
+      "name": "traces/multidomain/permissions-clean replay",
+      "elapsedSeconds": 0.1114,
+      "result": "PASS",
+      "decision": "INCONCLUSIVE"
+    },
+    {
+      "name": "traces/multidomain/permissions-regression replay",
+      "elapsedSeconds": 0.1053,
+      "result": "PASS",
+      "decision": "REJECTED"
+    },
+    {
+      "name": "traces/multidomain/etl-clean replay",
+      "elapsedSeconds": 0.1126,
+      "result": "PASS",
+      "decision": "INCONCLUSIVE"
+    },
+    {
+      "name": "traces/multidomain/etl-regression replay",
+      "elapsedSeconds": 0.0993,
+      "result": "PASS",
+      "decision": "REJECTED"
+    },
+    {
+      "name": "original structured capture replay",
+      "elapsedSeconds": 0.103,
+      "result": "PASS"
+    },
+    {
+      "name": "offline reproduction helper produces 7 exact prepared files",
+      "elapsedSeconds": 0.0731,
+      "result": "PASS"
+    }
+  ],
+  "totalElapsedSeconds": 1.7645,
+  "physicalExecutionAuthenticated": false,
+  "fullFreshInstallationQualified": false,
+  "privacyReview": "Explicit allowlist and scan for private host identifiers, paths and common secret formats; no organizer originals, answer key, raw Trap responses, unreviewed full logs or private media. Limited pattern scan is not an absolute secret guarantee.",
+  "baseEngineModulesUnchanged": 31,
+  "publicationAuthorized": false
+}

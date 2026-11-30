@@ -1,0 +1,15 @@
+{
+  "started": "2026-11-30T16:20:24.789574+00:00",
+  "ended": "2026-11-30T16:20:36.793863+00:00",
+  "elapsedSeconds": 12.004272870000023,
+  "wrapperExit": 2,
+  "newRunningContainers": [],
+  "gpuResidency": {
+    "samples": 22,
+    "residentSamples": 14,
+    "alerts": []
+  },
+  "observerStopped": true,
+  "errors": [],
+  "independentTerminalReviewRequired": true
+}

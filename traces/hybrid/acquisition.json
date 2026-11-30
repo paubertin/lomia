@@ -1,0 +1,22 @@
+{
+  "sourceRevision": "533bde5ccec589c5a65723a88ca653afbb73af7a",
+  "runId": "hybrid-json-j7771aex",
+  "ownerLauncherSha256": "2c3597c5361c088d104e9cad59ca705076b8b9fcf9935631063cb6bf574805ce",
+  "originalManifestSha256": "de33d7bea104de801ef46f5ed5cae9582e1e0b2744c53c5a600d6650ba584d38",
+  "manifestEntries": 67,
+  "receivedEntriesVerified": 47,
+  "model": "qwen3.5:latest",
+  "modelDigestOwnerObserved": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "ollamaVersionOwnerReported": "0.40.19",
+  "modelIdentityScope": "Owner-observed inventory and sampled backend telemetry; physical identity not independently authenticated",
+  "workerImage": "sha256:5388a27f19ee16f4aa71b1d6b54f621d2f952e9f9b9f571e50482732046f65e7",
+  "requestSha256": "da466d8b25836184171844afd75330f072c011b47d5895281c82d790d8a0d0b7",
+  "receiptSha256": "2a9b8380e6eb4f5d6f8343c31dc9f52cef13a6431723e877e7b565bac6c403d1",
+  "captureStreamSha256": "047e0d64d4926fc2ae379d8fbcb684a9c52224e72275d8297d1031cc49757bb4",
+  "rawObservationVideoSha256": "d67e55d50101242bd997df6d279c5d5b71c30b94ee141ea3b5acca2da3dcbc53",
+  "videoScope": "Original private OBS source, not included; submitted film is a separately reviewed editorial derivative",
+  "transformation": "Original Ollama request format json; local adapter derives schema from available case IDs, model slots and existing hypothesis IDs; sets think=false; unchanged response bytes",
+  "scope": "Original received trace files checked against pre-recorded pins; no physical execution authentication or causal advantage claim",
+  "executionAuthenticated": false,
+  "integrationAuthorized": false
+}

@@ -1,0 +1,214 @@
+[
+  {
+    "scenario": "transactions",
+    "variant": "clean",
+    "decision": "INCONCLUSIVE",
+    "terminal": "DOMAIN_EXHAUSTED",
+    "completePairs": 12,
+    "totalCases": 12,
+    "base": {
+      "conforming": 12,
+      "violating": 0,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "head": {
+      "conforming": 12,
+      "violating": 0,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "violations": 0,
+    "witnessCases": [],
+    "cleanupObserved": true,
+    "newContainers": [],
+    "receiptSha256": "f997b37eb5868597e93bfd4a527fb513ff51a85e59189d75d7b8ee5df713d7b7",
+    "replay": "PASS",
+    "exit": 3,
+    "elapsedSeconds": 3.409
+  },
+  {
+    "scenario": "transactions",
+    "variant": "regression",
+    "decision": "REJECTED",
+    "terminal": "DOMAIN_EXHAUSTED",
+    "completePairs": 12,
+    "totalCases": 12,
+    "base": {
+      "conforming": 12,
+      "violating": 0,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "head": {
+      "conforming": 11,
+      "violating": 1,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 1,
+        "upper": 1
+      }
+    },
+    "violations": 2,
+    "witnessCases": [
+      "transaction-7"
+    ],
+    "cleanupObserved": true,
+    "newContainers": [],
+    "receiptSha256": "8513b3edce1b6df2add7976df955e31bbadc5d7f2901d5cd7cee947325bedb10",
+    "replay": "PASS",
+    "exit": 2,
+    "elapsedSeconds": 3.22
+  },
+  {
+    "scenario": "permissions",
+    "variant": "clean",
+    "decision": "INCONCLUSIVE",
+    "terminal": "DOMAIN_EXHAUSTED",
+    "completePairs": 16,
+    "totalCases": 16,
+    "base": {
+      "conforming": 16,
+      "violating": 0,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "head": {
+      "conforming": 16,
+      "violating": 0,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "violations": 0,
+    "witnessCases": [],
+    "cleanupObserved": true,
+    "newContainers": [],
+    "receiptSha256": "329cff5bf56c0f103ebc5e5a6ad4e1b86316e4a088f19e8f967d41aa6479e68c",
+    "replay": "PASS",
+    "exit": 3,
+    "elapsedSeconds": 4.416
+  },
+  {
+    "scenario": "permissions",
+    "variant": "regression",
+    "decision": "REJECTED",
+    "terminal": "DOMAIN_EXHAUSTED",
+    "completePairs": 16,
+    "totalCases": 16,
+    "base": {
+      "conforming": 16,
+      "violating": 0,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "head": {
+      "conforming": 14,
+      "violating": 2,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 2,
+        "upper": 2
+      }
+    },
+    "violations": 2,
+    "witnessCases": [
+      "permission-6",
+      "permission-7"
+    ],
+    "cleanupObserved": true,
+    "newContainers": [],
+    "receiptSha256": "e625487c529fc43a48c5cb7c79227a35ac4973848ff885a8011ad3f60c03106a",
+    "replay": "PASS",
+    "exit": 2,
+    "elapsedSeconds": 4.56
+  },
+  {
+    "scenario": "etl",
+    "variant": "clean",
+    "decision": "INCONCLUSIVE",
+    "terminal": "DOMAIN_EXHAUSTED",
+    "completePairs": 12,
+    "totalCases": 12,
+    "base": {
+      "conforming": 12,
+      "violating": 0,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "head": {
+      "conforming": 12,
+      "violating": 0,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "violations": 0,
+    "witnessCases": [],
+    "cleanupObserved": true,
+    "newContainers": [],
+    "receiptSha256": "3d6eb6f758674d2e067f936d9e4821c46b8f52d9462534c1b8ebb189700125da",
+    "replay": "PASS",
+    "exit": 3,
+    "elapsedSeconds": 3.233
+  },
+  {
+    "scenario": "etl",
+    "variant": "regression",
+    "decision": "REJECTED",
+    "terminal": "DOMAIN_EXHAUSTED",
+    "completePairs": 12,
+    "totalCases": 12,
+    "base": {
+      "conforming": 12,
+      "violating": 0,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    "head": {
+      "conforming": 10,
+      "violating": 2,
+      "unknown": 0,
+      "violationMass": {
+        "lower": 2,
+        "upper": 2
+      }
+    },
+    "violations": 4,
+    "witnessCases": [
+      "data-1",
+      "data-5"
+    ],
+    "cleanupObserved": true,
+    "newContainers": [],
+    "receiptSha256": "9dbac74955d4f1b8e07e1ed46fe775a688304da7d59171d5af771ceb2bcb867a",
+    "replay": "PASS",
+    "exit": 2,
+    "elapsedSeconds": 3.75
+  }
+]

@@ -1,0 +1,11 @@
+config.local.json
+*.local.json
+.env
+.env.*
+!.env.example
+traces/*
+!traces/README.md
+!traces/hybrid/
+!traces/multidomain/
+outputs/
+node_modules/

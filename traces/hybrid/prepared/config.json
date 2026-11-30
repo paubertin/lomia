@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "inference": {
+    "version": 1,
+    "protocol": "ollama-chat",
+    "endpoint": "http://127.0.0.1:58100/api/chat",
+    "model": {
+      "requested": "qwen3.5:latest",
+      "expectedResponse": "qwen3.5:latest"
+    },
+    "generation": {
+      "temperature": 0.2,
+      "maxOutputTokens": 1536,
+      "contextTokens": 8192,
+      "tokenField": "num_predict",
+      "outputMode": "json-object",
+      "schema": null
+    },
+    "limits": {
+      "requestMs": 150000,
+      "maxCalls": 2,
+      "maxInputBytes": 65536,
+      "maxResponseBytes": 131072,
+      "maxReportedTokens": null
+    },
+    "capabilities": {
+      "declared": [
+        "system-messages",
+        "terminal-response",
+        "json-object",
+        "token-usage",
+        "context-control"
+      ],
+      "required": [
+        "token-usage"
+      ]
+    },
+    "dataPolicy": {
+      "network": "loopback",
+      "billing": "local-no-charge"
+    },
+    "auth": "none"
+  },
+  "investigation": {
+    "profile": "RECOMMENDED",
+    "overrides": {
+      "budget": 8,
+      "batch": 4,
+      "maxModelCalls": 2,
+      "sentinelEvery": 4,
+      "continueAfterWitness": true,
+      "maxInventedModels": 2,
+      "maxInvariants": 2,
+      "maxNoValueCalls": 3,
+      "exploreEvery": 4,
+      "salt": "hybrid-transaction-demo-v1"
+    }
+  },
+  "campaignTimeoutMs": 360000
+}

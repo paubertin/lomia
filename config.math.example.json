@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "inference": null,
+  "investigation": {
+    "profile": "QUICKSTART",
+    "overrides": {}
+  },
+  "campaignTimeoutMs": 300000
+}

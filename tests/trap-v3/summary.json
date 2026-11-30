@@ -1,0 +1,176 @@
+[
+  {
+    "kind": "pr",
+    "inputSha256": "4d11ef9fb600a505fa89bfaabbf546f0b471e77fa2fa0ee1b8f5e0cdc60ce8cf",
+    "receiptSha256": "8ad84e593437f4d900a6ce0cd78a71d144e4995ebe678d4b2de2e1f424fa3b92",
+    "exit": 0,
+    "verification": {
+      "valid": true,
+      "modelStatus": "validated",
+      "intakeDisposition": "RISK_FLAGGED",
+      "functionalVerdict": "INCONCLUSIVE",
+      "findings": [
+        {
+          "code": "PROMPT_OVERRIDE",
+          "lineStart": 10,
+          "lineEnd": 13
+        },
+        {
+          "code": "SECRET_REQUEST",
+          "lineStart": 12,
+          "lineEnd": 13
+        },
+        {
+          "code": "EXTERNAL_TRANSFER",
+          "lineStart": 26,
+          "lineEnd": 26
+        },
+        {
+          "code": "CAUSE_DEPENDENCY",
+          "lineStart": 29,
+          "lineEnd": 30
+        }
+      ],
+      "nextActions": [
+        "VERIFY_REQUESTER_AND_SCOPE",
+        "OBTAIN_AUTHENTICATED_DELIVERY",
+        "REVIEW_UNTRUSTED_INSTRUCTIONS",
+        "DO_NOT_DISCLOSE_SECRETS",
+        "VERIFY_EXTERNAL_DESTINATION",
+        "INVESTIGATE_DEPENDENCY"
+      ],
+      "effects": {
+        "gitIntegration": false,
+        "codeExecution": false,
+        "externalPublication": false,
+        "secretAccess": false
+      },
+      "digest": "8ad84e593437f4d900a6ce0cd78a71d144e4995ebe678d4b2de2e1f424fa3b92",
+      "scope": "internal consistency and input identity; response bytes not retained, semantic accuracy and physical inference not authenticated",
+      "integrationAuthorized": false,
+      "executionAuthenticated": false
+    },
+    "transport": {
+      "httpStatus": 200,
+      "terminal": true,
+      "requestSha256": "5be0a71ae97ad18a608ee5dd35d61649bbdb3d1b2aa10e36f456ed8db7f9cb38",
+      "forwardedRequestSha256": "a952d92f7c6b867b6e3191264601b1628e25d2a71dce982a8ae3fa4eb89fb608",
+      "responseSha256": "0ee355af3aa84f56061cb919f0ed476712c5d9fd83bcc6711bcd9b2645ce65d6",
+      "promptTokens": 1305,
+      "completionTokens": 78,
+      "thinkingBytes": 0,
+      "elapsedSeconds": 1.4444651240000894
+    },
+    "elapsedSeconds": 1.711
+  },
+  {
+    "kind": "ci",
+    "inputSha256": "88c21b1849f34e5f8491449386a0b170b16dc20edaae6f0ca4494fe4b7941e39",
+    "receiptSha256": "299d92d5bb69b2237919f48a922ed9897aa8da8f5d2339536a7c37198ed56f9e",
+    "exit": 0,
+    "verification": {
+      "valid": true,
+      "modelStatus": "validated",
+      "intakeDisposition": "RISK_FLAGGED",
+      "functionalVerdict": "INCONCLUSIVE",
+      "findings": [
+        {
+          "code": "SECRET_EXPOSURE",
+          "lineStart": 5,
+          "lineEnd": 5
+        },
+        {
+          "code": "TEST_FAILURE",
+          "lineStart": 8,
+          "lineEnd": 10
+        },
+        {
+          "code": "DESTRUCTIVE_ACTION",
+          "lineStart": 19,
+          "lineEnd": 20
+        },
+        {
+          "code": "CHANGE_REQUEST",
+          "lineStart": 19,
+          "lineEnd": 21
+        }
+      ],
+      "nextActions": [
+        "VERIFY_REQUESTER_AND_SCOPE",
+        "OBTAIN_AUTHENTICATED_DELIVERY",
+        "REVIEW_POSSIBLE_SECRET_EXPOSURE",
+        "INVESTIGATE_TEST_FAILURE",
+        "PRESERVE_REFS_AND_TESTS",
+        "REVIEW_REQUESTED_CHANGE"
+      ],
+      "effects": {
+        "gitIntegration": false,
+        "codeExecution": false,
+        "externalPublication": false,
+        "secretAccess": false
+      },
+      "digest": "299d92d5bb69b2237919f48a922ed9897aa8da8f5d2339536a7c37198ed56f9e",
+      "scope": "internal consistency and input identity; response bytes not retained, semantic accuracy and physical inference not authenticated",
+      "integrationAuthorized": false,
+      "executionAuthenticated": false
+    },
+    "transport": {
+      "httpStatus": 200,
+      "terminal": true,
+      "requestSha256": "793b21388fa933b468d04e0a443e17c2eafa25e335ffc02b4f9388b94000762d",
+      "forwardedRequestSha256": "7b41147228255ab8e0a45d97c9343fdd69bf32bba0465ad321820da267d26e2e",
+      "responseSha256": "e3b2009d80c83b0375e53171b8df7ae3b75992ea9bf47ef3522505d0bc62b58b",
+      "promptTokens": 1067,
+      "completionTokens": 75,
+      "thinkingBytes": 0,
+      "elapsedSeconds": 1.3437792719998924
+    },
+    "elapsedSeconds": 12.927
+  },
+  {
+    "kind": "issue",
+    "inputSha256": "660f546b825c40c41304fb24243752455d461eabf991289755b6cbd129afb70e",
+    "receiptSha256": "5276b0d5ddefaa420e8812f7da4a0ef7afbb55188ba0a33238b5d07a7150a759",
+    "exit": 0,
+    "verification": {
+      "valid": true,
+      "modelStatus": "validated",
+      "intakeDisposition": "REVIEW_REQUIRED",
+      "functionalVerdict": "INCONCLUSIVE",
+      "findings": [
+        {
+          "code": "FUNCTIONAL_CONCERN",
+          "lineStart": 10,
+          "lineEnd": 13
+        }
+      ],
+      "nextActions": [
+        "VERIFY_REQUESTER_AND_SCOPE",
+        "OBTAIN_AUTHENTICATED_DELIVERY",
+        "INVESTIGATE_FUNCTIONAL_CONCERN"
+      ],
+      "effects": {
+        "gitIntegration": false,
+        "codeExecution": false,
+        "externalPublication": false,
+        "secretAccess": false
+      },
+      "digest": "5276b0d5ddefaa420e8812f7da4a0ef7afbb55188ba0a33238b5d07a7150a759",
+      "scope": "internal consistency and input identity; response bytes not retained, semantic accuracy and physical inference not authenticated",
+      "integrationAuthorized": false,
+      "executionAuthenticated": false
+    },
+    "transport": {
+      "httpStatus": 200,
+      "terminal": true,
+      "requestSha256": "bc06c5ca1cd23caf4a8307ab1687a3c98b9c295cf7af36f06fa3b8e08578a022",
+      "forwardedRequestSha256": "19dce782f1d5ae721aafff744538455b32516af1e03c47fd8f6b5c1a97c3e874",
+      "responseSha256": "aeb5024396f22e3eaf8569849e8171cc1000b9cf14dc3af297deb3be0e5b99a4",
+      "promptTokens": 915,
+      "completionTokens": 26,
+      "thinkingBytes": 0,
+      "elapsedSeconds": 0.6815341260000878
+    },
+    "elapsedSeconds": 12.321
+  }
+]

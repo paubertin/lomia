@@ -1,0 +1,4 @@
+# No secrets; no mandatory API key for local operation.
+# This file is documentation only, not loaded automatically.
+# LOMIA_API_KEY=    # only if you explicitly configure bearer auth; inject securely
+# LOMIA_CAPTURE_READY=1  # only when an independent recorder is actually ready

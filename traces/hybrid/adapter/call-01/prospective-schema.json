@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "properties": {
+    "caseIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "transaction-0",
+          "transaction-1",
+          "transaction-2",
+          "transaction-3",
+          "transaction-4",
+          "transaction-5",
+          "transaction-7",
+          "transaction-8",
+          "transaction-9",
+          "transaction-10",
+          "transaction-11"
+        ]
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "hypothesis": {
+      "type": "string",
+      "enum": [
+        "all-zero-reference",
+        "all-one-alternative"
+      ]
+    },
+    "predictions": {
+      "type": "null"
+    },
+    "invariant": {
+      "type": "null"
+    }
+  },
+  "required": [
+    "caseIds",
+    "hypothesis",
+    "predictions",
+    "invariant"
+  ],
+  "additionalProperties": false
+}

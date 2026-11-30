@@ -1,0 +1,10 @@
+{"version":1,"runId":"hybrid-json-j7771aex","seq":1,"stage":"trigger","sourceSha256":"e155989288fe1bd49f931ccae636e9176036d4ada08a5e399651da4adf26a532"}
+{"version":1,"runId":"hybrid-json-j7771aex","seq":2,"stage":"delivery","sourceSha256":"e6c2286df280aaa53cc60e6070560c1532146de8c56e0b133d41d9114f45bfbe"}
+{"version":1,"runId":"hybrid-json-j7771aex","seq":3,"stage":"contract","sourceSha256":"a64d208123997112160d4f69f2cdab5c89a72e52059ffe728a7b752194ac0745"}
+{"version":1,"runId":"hybrid-json-j7771aex","seq":4,"stage":"llm","sourceSha256":"0b55dafdaef3755291ad5de65b3e195af99b274e7f084c463299e7295f42474c"}
+{"version":1,"runId":"hybrid-json-j7771aex","seq":5,"stage":"plan","sourceSha256":"2f9de7579b9ed7b28025c8b30aab1f4d7b451cc131098542420cb129766ff0ec"}
+{"version":1,"runId":"hybrid-json-j7771aex","seq":6,"stage":"execution","sourceSha256":"d919dd9bd91e9b9e22ef41167f83d75a50ede675f51916248d19aa941d198c53"}
+{"version":1,"runId":"hybrid-json-j7771aex","seq":7,"stage":"observation","sourceSha256":"f0461df49e49c7d2ebc168a602abf54a34fd43c0818eff37e9193a0b4de716fb"}
+{"version":1,"runId":"hybrid-json-j7771aex","seq":8,"stage":"verdict","sourceSha256":"381f9fcf1c19f4ee5b40c01965141945fe1360f58e0ad9b34a5f0309f6043159","verdict":"REJECTED"}
+{"version":1,"runId":"hybrid-json-j7771aex","seq":9,"stage":"effect","sourceSha256":"e9c3220c7d3df40b984851b4e1d658f472f19fe094a382dd258ae6ee13d66e35"}
+{"version":1,"runId":"hybrid-json-j7771aex","seq":10,"stage":"receipt","sourceSha256":"7d8daf748b91a1a3f94eb77f019bf7383b13d70e75966e381e7eb02feef7949f"}

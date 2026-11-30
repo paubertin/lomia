@@ -1,0 +1,11 @@
+{
+  "httpStatus": 200,
+  "terminal": true,
+  "requestSha256": "5be0a71ae97ad18a608ee5dd35d61649bbdb3d1b2aa10e36f456ed8db7f9cb38",
+  "forwardedRequestSha256": "a952d92f7c6b867b6e3191264601b1628e25d2a71dce982a8ae3fa4eb89fb608",
+  "responseSha256": "0ee355af3aa84f56061cb919f0ed476712c5d9fd83bcc6711bcd9b2645ce65d6",
+  "promptTokens": 1305,
+  "completionTokens": 78,
+  "thinkingBytes": 0,
+  "elapsedSeconds": 1.4444651240000894
+}

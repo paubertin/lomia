@@ -1,0 +1,2 @@
+{"valid":true,"scope":"offline-input-and-contract-validation","jobSha256":"59db5243e398b9dc533b34d1d560072b19440ded00e93fd1abeaf7da0a17a045","configurationFileSha256":"a5bdf1b0daa73c2b6ae1a2f7677200bc5ae5172a36c03f359185799a291f8860","requestSha256":"5886a1fe01a60d98ed091ba23013239cae35a376ff75f59bdb71a5a3ea34fa74","profile":"RECOMMENDED","mode":"deterministic","caseCount":16,"budget":16,"batch":4,"maxModelCalls":0,"networkAccess":false,"workerExecution":false,"candidateExecution":false,"integrationAuthorized":false}
+

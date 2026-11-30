@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "inference": {
+    "version": 1,
+    "protocol": "openai-chat-completions",
+    "endpoint": "http://127.0.0.1:8080/v1/chat/completions",
+    "model": {
+      "requested": "REPLACE_WITH_INSTALLED_MODEL",
+      "expectedResponse": "REPLACE_WITH_REPORTED_MODEL"
+    },
+    "generation": {
+      "temperature": 0.2,
+      "maxOutputTokens": 512,
+      "contextTokens": null,
+      "tokenField": "max_tokens",
+      "outputMode": "json-object",
+      "schema": null
+    },
+    "limits": {
+      "requestMs": 90000,
+      "maxCalls": 4,
+      "maxInputBytes": 65536,
+      "maxResponseBytes": 131072,
+      "maxReportedTokens": null
+    },
+    "capabilities": {
+      "declared": [
+        "system-messages",
+        "terminal-response",
+        "json-object",
+        "token-usage"
+      ],
+      "required": [
+        "token-usage"
+      ]
+    },
+    "dataPolicy": {
+      "network": "loopback",
+      "billing": "local-no-charge"
+    },
+    "auth": "none"
+  },
+  "investigation": {
+    "profile": "QUICKSTART",
+    "overrides": {}
+  },
+  "campaignTimeoutMs": 300000
+}
