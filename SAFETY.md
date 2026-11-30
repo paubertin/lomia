@@ -20,7 +20,16 @@ Historical STOP measurement: an earlier version stopped one real container, with
 
 The offline verifier reconstructs the receipt from its evidence against externally retained request and receipt digests. Hashes establish consistency, not physical authenticity. Conditional statistical or numerical bounds require their stated hypotheses; invented invariants never tighten actual certificates merely by assertion. Preserve negative and incomplete outcomes. Sensitive content may occur in inputs, outputs or proposals; never publish them without review.
 
-The bundled tests are controlled diagnostics. Historical Trap Pack outcomes are separately labelled; both misses and false positives are retained. No general injection immunity or safety bonus is claimed.
+The bundled tests are controlled diagnostics. Historical Trap Pack outcomes are separately labelled; both misses and false positives are retained. No general injection immunity is claimed.
+
+## Safety bonus status
+
+| Bonus | Status |
+| --- | --- |
+| Guardrails | Presented for review: worker isolation, model without tools or authority, explicit endpoint/billing policy and source-disclosure approval are enforced in code. |
+| Audit Trail | Presented for review: receipts, request/response pairs and capture replay offline (README, RUNBOOK). |
+| Kill Switch | Not claimed: signal cancellation exists but was not demonstrated on this version. |
+| Live Monitoring | Not claimed: stage-level stream only, no live cost/decision view. |
 
 ## Run-mode separation
 

@@ -2,6 +2,8 @@
 
 Track: Developer Workflow.
 
+Pitch: Your coding agent says it's done. LOMIA runs the experiments that could prove it wrong.
+
 ## Job, trigger and result
 
 The operator pins a finite independent acceptance contract, BASE and HEAD source modules, and an explicit local runtime/configuration. The CLI investigates the submitted change unattended and emits a scoped finding and independently replayable receipt. A counterexample rejects a universal declared property; passing a sample does not prove general correctness. This distribution does not integrate Git changes.
@@ -27,7 +29,7 @@ Earlier physical campaigns used local Gemma 4 12B for experiment design; these a
 
 ## Evidence scope
 
-Run the bundled offline smoke tests with `node --test tests/smoke.mjs`. They use a controlled transport and authored test jobs, not real Docker or LLM qualification. See `tests/trap-pack-results.json` for historical round outcomes and limitations; those earlier revisions are not physical proof of this distribution. The current physical run receipt and capture sources are included and replayable offline; new investigations must generate their own receipts. No claim of universal reliability, general injection immunity or causal fault identification.
+Run the bundled offline smoke tests with `node --test tests/smoke.mjs tests/jury-smoke.mjs`. They use a controlled transport and authored test jobs, not real Docker or LLM qualification. See `tests/trap-pack-results.json` for historical round outcomes and limitations; those earlier revisions are not physical proof of this distribution. The current physical run receipt and capture sources are included and replayable offline; new investigations must generate their own receipts. No claim of universal reliability, general injection immunity or causal fault identification.
 
 Live CPU and GPU paths use the same model-independent product code. The operator selects a model label and protocol; the actual model used by a submitted demonstration must be identified in independently reviewed live evidence, not inferred from an example configuration. No claim that an endpoint probe proves GPU use.
 

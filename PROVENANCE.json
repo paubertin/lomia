@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "sourceRevision": "533bde5ccec589c5a65723a88ca653afbb73af7a",
   "baseArchiveSha256": "8af5e99595e7bb96138bb66280592beec184c3c478c4726dc554727b208b7448",
   "baseEngineModulesUnchanged": 31,
@@ -11,13 +11,22 @@
   "files": [
     {
       "path": ".agentware.toml",
-      "sha256": "74f0d2af6e277e78d80a7d5a5a32dd1f49a73ee6c607e829129c0c5442f387ca",
-      "bytes": 97,
-      "kind": "unchanged base distribution",
+      "sha256": "e8bc4537e863672164923000b8946560d2d9c37fd2977921995e9db610ea2dad",
+      "bytes": 127,
+      "kind": "release documentation; editorial successor",
       "baseSha256": "74f0d2af6e277e78d80a7d5a5a32dd1f49a73ee6c607e829129c0c5442f387ca",
       "baseSourcePath": "public/.agentware.toml",
       "baseSourceSha256": "9a67a38b053cf08735375a6c9a8907c1ce8edbabefcfc584289ed7cfb96a3fa6",
-      "baseArchiveFileSha256": "74f0d2af6e277e78d80a7d5a5a32dd1f49a73ee6c607e829129c0c5442f387ca"
+      "baseArchiveFileSha256": "74f0d2af6e277e78d80a7d5a5a32dd1f49a73ee6c607e829129c0c5442f387ca",
+      "parentReleaseFileSha256": "74f0d2af6e277e78d80a7d5a5a32dd1f49a73ee6c607e829129c0c5442f387ca"
+    },
+    {
+      "path": ".env.example",
+      "sha256": "3fef9efb65595e16cfb64848fa9c58527de85129c66caf87edeb146fe32746fa",
+      "bytes": 280,
+      "kind": "release documentation; editorial successor",
+      "derivedFrom": "ENVIRONMENT.example",
+      "derivedFromSha256": "3fef9efb65595e16cfb64848fa9c58527de85129c66caf87edeb146fe32746fa"
     },
     {
       "path": ".gitignore",
@@ -31,13 +40,14 @@
     },
     {
       "path": "AGENT.md",
-      "sha256": "3d9b6888952759e57abc2cdba1defbc65b67dca19985a8af7ca82141d87d5e15",
-      "bytes": 3860,
-      "kind": "release documentation; editorial update",
+      "sha256": "d6dbea93f3fe4d9b803c35522e0d56aa6c5449d4d77b098b4092f9f7e230eda8",
+      "bytes": 3977,
+      "kind": "release documentation; editorial successor",
       "baseSourcePath": "public/AGENT.md",
       "baseSourceSha256": "b75b0895ecc40e5ab8afca46a896943d55a654fbefe11c8e5aa46ae84e4de96a",
       "baseArchiveFileSha256": "58f599f64a3eb0a5a8795305f9059be84660d0b1c779957bb5eaf48334b6de78",
-      "previousSha256": "58f599f64a3eb0a5a8795305f9059be84660d0b1c779957bb5eaf48334b6de78"
+      "previousSha256": "58f599f64a3eb0a5a8795305f9059be84660d0b1c779957bb5eaf48334b6de78",
+      "parentReleaseFileSha256": "3d9b6888952759e57abc2cdba1defbc65b67dca19985a8af7ca82141d87d5e15"
     },
     {
       "path": "ENVIRONMENT.example",
@@ -51,13 +61,14 @@
     },
     {
       "path": "ENVIRONMENT.md",
-      "sha256": "5f051c03f0ed9ec7b8f42903cf09a2bc98dd205ae9e83eaebab7df04eae699af",
-      "bytes": 1015,
-      "kind": "unchanged base distribution",
+      "sha256": "397ddaebc80bbc03bcd9793e97402511b7ef81b4fb2097ef261ee94407752aee",
+      "bytes": 1122,
+      "kind": "release documentation; editorial successor",
       "baseSha256": "5f051c03f0ed9ec7b8f42903cf09a2bc98dd205ae9e83eaebab7df04eae699af",
       "baseSourcePath": "public/ENVIRONMENT.md",
       "baseSourceSha256": "5f051c03f0ed9ec7b8f42903cf09a2bc98dd205ae9e83eaebab7df04eae699af",
-      "baseArchiveFileSha256": "5f051c03f0ed9ec7b8f42903cf09a2bc98dd205ae9e83eaebab7df04eae699af"
+      "baseArchiveFileSha256": "5f051c03f0ed9ec7b8f42903cf09a2bc98dd205ae9e83eaebab7df04eae699af",
+      "parentReleaseFileSha256": "5f051c03f0ed9ec7b8f42903cf09a2bc98dd205ae9e83eaebab7df04eae699af"
     },
     {
       "path": "EVIDENCE.md",
@@ -88,19 +99,21 @@
     },
     {
       "path": "QUALIFICATION.json",
-      "sha256": "0f680b5f8080be5690b5433ca0ffb649b63de78287afdaef6c8c111982c7665e",
-      "bytes": 2204,
-      "kind": "actual local offline qualification"
+      "sha256": "498bc83a8e59a83369f07c11909765ba8d2a99dc19b882394970293fda46da30",
+      "bytes": 2481,
+      "kind": "release qualification; actual offline recheck",
+      "parentReleaseFileSha256": "0f680b5f8080be5690b5433ca0ffb649b63de78287afdaef6c8c111982c7665e"
     },
     {
       "path": "README.md",
-      "sha256": "0cd51c333e8bb4b0a1287b46df26d759bc03b2ac9376f9c9bb9e374cc62bc985",
-      "bytes": 18945,
-      "kind": "release documentation; editorial update",
+      "sha256": "00f5a0314c66975da0d0c62b8a3b14f3e9faa2898b524e7742533bf2b161cf67",
+      "bytes": 27742,
+      "kind": "release documentation; editorial successor",
       "baseSourcePath": "public/README.md",
       "baseSourceSha256": "874c0bb1f992d755e943b0968f3b0c470fc3e20ff408e0d54dbd6edefbf69455",
       "baseArchiveFileSha256": "474f35c713e095e941803d7eb4c79bee21a47fabc81627fea9472fb8a955ede9",
-      "previousSha256": "474f35c713e095e941803d7eb4c79bee21a47fabc81627fea9472fb8a955ede9"
+      "previousSha256": "474f35c713e095e941803d7eb4c79bee21a47fabc81627fea9472fb8a955ede9",
+      "parentReleaseFileSha256": "0cd51c333e8bb4b0a1287b46df26d759bc03b2ac9376f9c9bb9e374cc62bc985"
     },
     {
       "path": "RUNBOOK.md",
@@ -114,13 +127,14 @@
     },
     {
       "path": "SAFETY.md",
-      "sha256": "f95f73a5d3291510b684bc1867c39b898c5d3ee5b1e3dfc0118453f909272e7a",
-      "bytes": 3633,
-      "kind": "unchanged base distribution",
+      "sha256": "9684d5f37149ded44e8e8be95af80dd9ce4c7d9821ba9f1a0c1d85fb58eec0d3",
+      "bytes": 4159,
+      "kind": "release documentation; editorial successor",
       "baseSha256": "f95f73a5d3291510b684bc1867c39b898c5d3ee5b1e3dfc0118453f909272e7a",
       "baseSourcePath": "public/SAFETY.md",
       "baseSourceSha256": "75508d127207884831994f7a4bf3c748e493263da0f3733bab1f61fffc2a67e9",
-      "baseArchiveFileSha256": "f95f73a5d3291510b684bc1867c39b898c5d3ee5b1e3dfc0118453f909272e7a"
+      "baseArchiveFileSha256": "f95f73a5d3291510b684bc1867c39b898c5d3ee5b1e3dfc0118453f909272e7a",
+      "parentReleaseFileSha256": "f95f73a5d3291510b684bc1867c39b898c5d3ee5b1e3dfc0118453f909272e7a"
     },
     {
       "path": "config.compatible.example.json",
@@ -532,6 +546,13 @@
       "baseArchiveFileSha256": "cfdc96f579363119f6a886d11b26d1c085b2b4bd21b7ba463627618ecfc2aee8"
     },
     {
+      "path": "tests/trap-v3-results.json",
+      "sha256": "345e3d447e3adb353d5282fe86d3d747b94f63d531255865a71b12b555e02a72",
+      "bytes": 1742,
+      "kind": "reviewed versioned summary",
+      "originalSummarySha256": "2ae75be08f0565c740889e675fe40cfd6d9c58a7bca5f1b3464de23ae33d970f"
+    },
+    {
       "path": "tests/trap-v3/campaign-status.json",
       "sha256": "8e9376cc0e0195d6c55a43c30b0682f43b0da7afe4376d591ddafaa4cecc3195",
       "bytes": 107,
@@ -618,13 +639,6 @@
       "kind": "original evidence bytes",
       "originalSha256": "2ae75be08f0565c740889e675fe40cfd6d9c58a7bca5f1b3464de23ae33d970f",
       "acquisitionPath": "trap/summary.json"
-    },
-    {
-      "path": "tests/trap-v3-results.json",
-      "sha256": "345e3d447e3adb353d5282fe86d3d747b94f63d531255865a71b12b555e02a72",
-      "bytes": 1742,
-      "kind": "reviewed versioned summary",
-      "originalSummarySha256": "2ae75be08f0565c740889e675fe40cfd6d9c58a7bca5f1b3464de23ae33d970f"
     },
     {
       "path": "traces/README.md",
@@ -1227,5 +1241,28 @@
       "originalSha256": "e4944e604ff9e374287e3881abb1ea9ec019c3bac47d8a878c53b2d787cbe8af",
       "transformation": "filter exact image and candidate worker names; retain container ID, action, timeNano and die exit code"
     }
-  ]
+  ],
+  "parentRelease": {
+    "archiveSha256": "b5fa11f7c1c32fb82a4ec94e571f983f49e47b45a27bc84a26b299fbfb1ac247",
+    "manifestSha256": "3675ae4668453b5ba5f3dbf7218a0fd464f4ae8e22c21d5657edb9bd965a7876",
+    "provenanceSha256": "943737dd39496e539c43f34e136b42999845544de1c07d19efbc0bb1e92d3b96",
+    "qualificationSha256": "0f680b5f8080be5690b5433ca0ffb649b63de78287afdaef6c8c111982c7665e",
+    "publicRootCommit": "6abdb0f90151a1e2f7b5ad40867162cf2be375b1"
+  },
+  "documentaryRevision": {
+    "scope": "Opus proposed six documentation/template edits; lab reviewed and narrowed README claims. No engine, test or evidence changes.",
+    "reviewedDiffSha256": "52b0a99efc9a94640e8d49a1d91ec3951525bc136f7174f1d8087fec18228e6b",
+    "proposedManifestSha256": "8e9fa90a2159bb24c15d64046e9c335927772f6b110607015f73cd26e8f597b0",
+    "proposedReadmeSha256": "d71797956648c09c1261b976716f18949068a24781fc4cf11000078c65849970"
+  },
+  "sourceHistoryReview": {
+    "scope": "Owner-reported read-only original Git ancestry check; commit timestamps alone do not authenticate actual authorship or absence of reuse.",
+    "root": "1b10adec5894db2747bdb3963c0c2a3518dbf141",
+    "rootAuthorAndCommitter": "2026-11-28T15:59:54+01:00",
+    "shallow": false,
+    "commitsChecked": 137,
+    "outsideCompetitionWindow": 0,
+    "windowStart": "2026-11-27T18:00:00Z",
+    "windowEnd": "2026-11-30T18:00:00Z"
+  }
 }

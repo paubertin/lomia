@@ -1,68 +1,67 @@
 {
-  "scope": "Local clean staging tree, preinstalled Node v22.16.0, Python 3.13.5. No runtime downloads, real inference, Docker, OS install or fresh-host setup measured. Original receipt replay only; controlled smoke tests use authored Node worker.",
+  "scope": "Documentation-only successor to the exact qualified private archive. Local isolated extracted copy, preinstalled Node v22.16.0. No physical execution, Docker, model calls, runtime downloads or fresh-host setup measured.",
+  "parentArchiveSha256": "b5fa11f7c1c32fb82a4ec94e571f983f49e47b45a27bc84a26b299fbfb1ac247",
+  "parentQualificationSha256": "0f680b5f8080be5690b5433ca0ffb649b63de78287afdaef6c8c111982c7665e",
   "checks": [
     {
-      "name": "6 offline smoke diagnostics",
-      "elapsedSeconds": 0.6946,
+      "name": "6 distributed controlled diagnostics",
+      "elapsedSeconds": 0.8456,
       "result": "PASS"
     },
     {
-      "name": "traces/hybrid replay",
-      "elapsedSeconds": 0.108,
+      "name": "hybrid original receipt replay",
+      "elapsedSeconds": 0.113,
       "result": "PASS",
       "decision": "REJECTED"
     },
     {
-      "name": "traces/multidomain/transactions-clean replay",
+      "name": "traces/multidomain/transactions-clean receipt replay",
+      "elapsedSeconds": 0.0959,
+      "result": "PASS",
+      "decision": "INCONCLUSIVE"
+    },
+    {
+      "name": "traces/multidomain/transactions-regression receipt replay",
+      "elapsedSeconds": 0.0957,
+      "result": "PASS",
+      "decision": "REJECTED"
+    },
+    {
+      "name": "traces/multidomain/permissions-clean receipt replay",
+      "elapsedSeconds": 0.1089,
+      "result": "PASS",
+      "decision": "INCONCLUSIVE"
+    },
+    {
+      "name": "traces/multidomain/permissions-regression receipt replay",
+      "elapsedSeconds": 0.1044,
+      "result": "PASS",
+      "decision": "REJECTED"
+    },
+    {
+      "name": "traces/multidomain/etl-clean receipt replay",
+      "elapsedSeconds": 0.1107,
+      "result": "PASS",
+      "decision": "INCONCLUSIVE"
+    },
+    {
+      "name": "traces/multidomain/etl-regression receipt replay",
       "elapsedSeconds": 0.1024,
       "result": "PASS",
-      "decision": "INCONCLUSIVE"
-    },
-    {
-      "name": "traces/multidomain/transactions-regression replay",
-      "elapsedSeconds": 0.1132,
-      "result": "PASS",
       "decision": "REJECTED"
     },
     {
-      "name": "traces/multidomain/permissions-clean replay",
-      "elapsedSeconds": 0.1114,
-      "result": "PASS",
-      "decision": "INCONCLUSIVE"
-    },
-    {
-      "name": "traces/multidomain/permissions-regression replay",
-      "elapsedSeconds": 0.1053,
-      "result": "PASS",
-      "decision": "REJECTED"
-    },
-    {
-      "name": "traces/multidomain/etl-clean replay",
-      "elapsedSeconds": 0.1126,
-      "result": "PASS",
-      "decision": "INCONCLUSIVE"
-    },
-    {
-      "name": "traces/multidomain/etl-regression replay",
-      "elapsedSeconds": 0.0993,
-      "result": "PASS",
-      "decision": "REJECTED"
-    },
-    {
-      "name": "original structured capture replay",
-      "elapsedSeconds": 0.103,
-      "result": "PASS"
-    },
-    {
-      "name": "offline reproduction helper produces 7 exact prepared files",
-      "elapsedSeconds": 0.0731,
+      "name": "original 10-stage capture replay",
+      "elapsedSeconds": 0.1174,
       "result": "PASS"
     }
   ],
-  "totalElapsedSeconds": 1.7645,
+  "totalElapsedSeconds": 1.704,
   "physicalExecutionAuthenticated": false,
   "fullFreshInstallationQualified": false,
-  "privacyReview": "Explicit allowlist and scan for private host identifiers, paths and common secret formats; no organizer originals, answer key, raw Trap responses, unreviewed full logs or private media. Limited pattern scan is not an absolute secret guarantee.",
   "baseEngineModulesUnchanged": 31,
+  "allShippedEngineAndEvidenceFilesUnchanged": true,
+  "qualificationInherited": "Previous exact preparation-helper check and physical evidence remain applicable because those files are byte-identical; not repeated here.",
+  "privacyReview": "Parent allowlist unchanged except six reviewed documentation/configuration-template edits; exact .env.example is a comment-only copy of ENVIRONMENT.example. No new raw evidence or private credentials.",
   "publicationAuthorized": false
 }
